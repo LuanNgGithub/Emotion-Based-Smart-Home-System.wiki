@@ -23,7 +23,7 @@
     * Kilo: Sat, Sun
     * Samuel: Mon, Thursday (after class),Sat
 * Deadlines:
-* 10/12/2024: Brainstorm and come up with at least 3 ideas.
-* 10/15/2024: Finish reviewing project ideas.
-* 10/16/2024: Finalize the project idea.
-* 10/17/2024: Turn in assignments before 10 AM.
+  1. 10/12/2024: Brainstorm and come up with at least 3 ideas.
+  1. 10/15/2024: Finish reviewing project ideas.
+  1. 10/16/2024: Finalize the project idea.
+  1. 10/17/2024: Turn in assignments before 10 AM.
