@@ -1,5 +1,5 @@
 # Project Overview
-* [Design Specification](Practicum-Product-Design-Specification.md)
+* [Design Specification](Practicum-Product-Design-Specification)
 # Meeting Minutes
 * [10-24-2024](Meeting-Minute-10‐24‐2024)
 * [10-19-2024](Meeting-Minute-10‐19‐2024)
