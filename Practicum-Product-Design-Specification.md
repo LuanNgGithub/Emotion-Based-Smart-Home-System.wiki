@@ -32,7 +32,7 @@ The product could sell for approximately $500-$600, depending on the desired abi
 # Design Specification
 ## Sensors: 
 * Raspberry Pi Camera Module 
-* RCWL-0516 Microwave Radar Sensor
+* HC-SR04 Ultrasonic Sensor
 ## Processor: 
 * Nvidia Jetson Orin Nano for real-time processing and emotion detection.
 ## Actuators:
