@@ -11,8 +11,8 @@ Estimated Price:
 The product could sell for approximately $500-$600, depending on the desired abilities of the device such as smart home integration and mobile notifications. 
 
 # Requirements
-* Must automatically analyze emotional states through facial expressions and body movements *.
-* Must adjust the environment (e.g., lighting, music, temperature) according to detected emotions.
+* Must automatically analyze emotional states through facial expressions*.
+* Must adjust the atmosphere lamp and music according to detected emotions.
 * Must not compromise user privacy during facial recognition and emotion analysis.
 * Must not store personal data without explicit user consent.
 * Must notify users of critical system errors.
