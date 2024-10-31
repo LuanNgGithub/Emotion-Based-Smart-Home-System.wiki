@@ -7,3 +7,5 @@
 * [10-12-2024](Meeting-Minute-10‐12‐2024)
 # Schematic
 * [Preliminary Schematic](Preliminary-Schematic)
+# Design Matrix and AHP
+* [Design Matrix and AHP](Design-Matrix-and-AHP)
