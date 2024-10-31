@@ -1,4 +1,3 @@
-# Design Matrix and AHP
 10/28/2024
 Group 6: Samuel Shen, Luan Nguyen, Kilo Bao, Kamal Smith
 
