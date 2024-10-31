@@ -5,6 +5,7 @@
 # Design Matrix and AHP
 * [Design Matrix and AHP](Design-Matrix-and-AHP)
 # Meeting Minutes
+* [10-31-2024](Meeting-Minute-10‐31‐2024)
 * [10-24-2024](Meeting-Minute-10‐24‐2024)
 * [10-19-2024](Meeting-Minute-10‐19‐2024)
 * [10-17-2024](Meeting-Minute-10‐17‐2024)
