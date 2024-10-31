@@ -23,11 +23,12 @@ The product could sell for approximately $500-$600, depending on the desired abi
 
 # System Architecture
 ## Level 0 Block Diagram
-![image](https://github.com/user-attachments/assets/5e8ac809-82c9-4afa-9274-803022e7099c)
+![image](https://github.com/user-attachments/assets/b3675b7c-e427-4720-b160-b0b5c46ecf5d)
 
 
 ## Level 1 Block Diagram
-![image](https://github.com/user-attachments/assets/bc09e1ea-c624-4405-86aa-7f1f99073c50)
+![image](https://github.com/user-attachments/assets/d55837c4-2c32-4c12-b008-3334578d1721)
+
 
 
 # Design Specification
