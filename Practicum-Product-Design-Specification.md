@@ -12,7 +12,7 @@ The product could sell for approximately $500-$600, depending on the desired abi
 
 # Requirements
 * Must automatically analyze emotional states through facial expressions.
-* Must adjust the atmosphere lamp depending on users emotions.
+* Must adjust the LED strip depending on users emotions.
 * Must adjust the music according to detected emotions.
 * Should squirt water at the user if detected emotion is angry
 * May be able to learn the user's emotional preferences over time and provide personalized suggestions.
@@ -40,7 +40,7 @@ The product could sell for approximately $500-$600, depending on the desired abi
 * Spray bottle (with water)
 * HC-SR04 Ultrasonic Distance Sensor 
 * SW280408-1 Audio Speaker
-* LED Lights
+* LED strips
 * Aroma Diffuser
 ## Power: 
 * Household AC converted to suitable DC levels for all components.
