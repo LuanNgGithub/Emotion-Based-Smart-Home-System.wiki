@@ -22,12 +22,12 @@ The product could sell for approximately $500-$600, depending on the desired abi
 
 # System Architecture
 ## Level 0 Block Diagram
+![image](https://github.com/user-attachments/assets/5e8ac809-82c9-4afa-9274-803022e7099c)
 
-![Screenshot 2024-10-23 193218](https://github.com/user-attachments/assets/cd966a61-3aa8-4886-bdd4-2350bb4ce63f)
 
 ## Level 1 Block Diagram
+![image](https://github.com/user-attachments/assets/bc09e1ea-c624-4405-86aa-7f1f99073c50)
 
-![Screenshot 2024-10-23 200933](https://github.com/user-attachments/assets/658b2570-0825-4605-95f5-79dcec471c37)
 
 # Design Specification
 ## Sensors: 
