@@ -10,4 +10,4 @@
 * [10-17-2024](Meeting-Minute-10‐17‐2024)
 * [10-12-2024](Meeting-Minute-10‐12‐2024)
 # Spec Sheets
-* [Ultrasonic Sensor](PDFs/HC-SR04-Ultrasonic.pdf)
+* [Ultrasonic Sensor](Emotion-Based-Smart-Home-System/PDFs/HC-SR04-Ultrasonic.pdf)
