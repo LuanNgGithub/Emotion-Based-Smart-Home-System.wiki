@@ -1,5 +1,5 @@
 # Executive Summary with Concept of Operations
-The Emotion-Adaptive Smart Home system is designed to enhance user comfort by adapting the home environment based on the homeowner's real-time emotional state. It uses facial recognition, and a sensor to detect user presence to assess the user's emotions and adjust various environmental factors such as lighting, music, and aromas. The intended users are individuals who want a more personalized and comforting home environment. This smart home system operates automatically using a controller (Nvidia Jetson Orin Nano), sensors (camera, ultrasonic sensor) and actuators (lighting, speakers, mist). Users can interact with the system through mobile notifications or voice commands to request specific actions or view emotional insights.
+The Emotion-Adaptive Smart Home system is designed to enhance user comfort by adapting the home environment based on the homeowner's real-time emotional state. It a sensor to detect users presence and facial recognition to assess the user's emotions and adjust various environmental factors such as lighting, music, and aromas. The intended users are individuals who want a more personalized and comforting home environment. This smart home system operates automatically using a controller (Nvidia Jetson Orin Nano), sensors (camera, ultrasonic sensor) and actuators (lighting, speakers, mist). Users can interact with the system through mobile notifications or voice commands to request specific actions or view emotional insights.
 
 
 # Brief "Market" Analysis
@@ -38,14 +38,12 @@ The product could sell for approximately $500-$600, depending on the desired abi
 * Nvidia Jetson Orin Nano for real-time processing and emotion detection.
 ## Actuators:
 * Aquaneat Small Fountain Pump
-* Spray bottle (with water)
-* HC-SR04 Ultrasonic Distance Sensor 
 * SW280408-1 Audio Speaker
 * LED strips
 * Aroma Diffuser
 ## Power: 
 * Household AC converted to suitable DC levels for all components.
-## Firmware: 
+## Software: 
 * Real-time processing implemented using Python
 * Yolov8 facial recognition software
 ## Development Environment: 
