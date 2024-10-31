@@ -15,7 +15,7 @@ The product could sell for approximately $500-$600, depending on the desired abi
 * Must adjust the LED strip depending on users emotions.
 * Must adjust the music according to detected emotions.
 * Should detect the users presence using an ultrasonic sensor. 
-* Should squirt water at the user if detected emotion is angry
+* Should squirt water at the user if detected emotion is angry.
 * May be able to learn the user's emotional preferences over time and provide personalized suggestions.
 * May keep a room smelling fantastic with special aromas.
 
@@ -38,12 +38,14 @@ The product could sell for approximately $500-$600, depending on the desired abi
 * Nvidia Jetson Orin Nano for real-time processing and emotion detection.
 ## Actuators:
 * Aquaneat Small Fountain Pump
+* Spray bottle (with water)
+* HC-SR04 Ultrasonic Distance Sensor 
 * SW280408-1 Audio Speaker
 * LED strips
 * Aroma Diffuser
 ## Power: 
 * Household AC converted to suitable DC levels for all components.
-## Software: 
+## Firmware: 
 * Real-time processing implemented using Python
 * Yolov8 facial recognition software
 ## Development Environment: 
