@@ -6,14 +6,15 @@ The Emotion-Adaptive Smart Home system is designed to enhance user comfort by ad
 Intended Customers / Users: 
 Homeowners interested in personalized home automation and wellness improvement.
 Competition: 
-Current smart home systems focus primarily on basic automation such as temperature or lighting. Few integrate emotional analysis to enhance comfort. The Emotion-Adaptive Smart Home stands out by actively assessing and responding to emotional states, not just static environmental triggers.
+Current smart home systems focus primarily on basic automations without real time analysis of the user. The Emotion-Adaptive Smart Home stands out by actively assessing and responding to emotional states, not just static environmental triggers.
 Estimated Price: 
 The product could sell for approximately $500-$600, depending on the desired abilities of the device such as smart home integration and mobile notifications. 
 
-# Requirements
+# Requirements 
 * Must automatically analyze emotional states through facial expressions.
 * Must adjust the LED strip depending on users emotions.
 * Must adjust the music according to detected emotions.
+* Should detect the users presence using an ultrasonic sensor. 
 * Should squirt water at the user if detected emotion is angry
 * May be able to learn the user's emotional preferences over time and provide personalized suggestions.
 * May keep a room smelling fantastic with special aromas.
