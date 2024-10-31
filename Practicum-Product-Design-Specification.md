@@ -38,14 +38,12 @@ The product could sell for approximately $500-$600, depending on the desired abi
 * Nvidia Jetson Orin Nano for real-time processing and emotion detection.
 ## Actuators:
 * Aquaneat Small Fountain Pump
-* Spray bottle (with water)
-* HC-SR04 Ultrasonic Distance Sensor 
 * SW280408-1 Audio Speaker
 * LED strips
 * Aroma Diffuser
 ## Power: 
 * Household AC converted to suitable DC levels for all components.
-## Firmware: 
+## Software: 
 * Real-time processing implemented using Python
 * Yolov8 facial recognition software
 ## Development Environment: 
