@@ -13,12 +13,9 @@ The product could sell for approximately $500-$600, depending on the desired abi
 # Requirements
 * Must automatically analyze emotional states through facial expressions and body movements *.
 * Must adjust the environment (e.g., lighting, music, temperature) according to detected emotions.
-* Must be able to run continuously for long periods of time without overheating.
 * Must not compromise user privacy during facial recognition and emotion analysis.
 * Must not store personal data without explicit user consent.
-* Must not be overly complex to set up or use.
 * Must notify users of critical system errors.
-* Must not ignore user overrides.
 * Must provide mobile notifications regarding emotional analysis and maintenance requirements.
 * Should be compatible with existing smart home devices (e.g., smart speakers, lighting, thermostat).
 * May be able to learn the user's emotional preferences over time and provide personalized suggestions.
