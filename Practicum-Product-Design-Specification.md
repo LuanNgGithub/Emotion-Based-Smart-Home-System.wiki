@@ -1,5 +1,6 @@
 # Executive Summary with Concept of Operations
-The Emotion-Adaptive Smart Home system is designed to enhance user comfort by adapting the home environment based on the homeowner's real-time emotional state. It uses facial recognition, and body movement tracking to assess the user's emotions and adjust various environmental factors such as lighting, temperature, music, and aromas. The intended users are individuals who want a more personalized and comforting home environment. This smart home system operates automatically using a controller (Nvidia Jetson Orin Nano), sensors (camera, radar, motion detectors), and actuators (lighting, speakers, mist, etc.). Users can interact with the system through mobile notifications or voice commands to request specific actions or view emotional insights....
+The Emotion-Adaptive Smart Home system is designed to enhance user comfort by adapting the home environment based on the homeowner's real-time emotional state. It uses facial recognition, and a sensor to detect user presence to assess the user's emotions and adjust various environmental factors such as lighting, music, and aromas. The intended users are individuals who want a more personalized and comforting home environment. This smart home system operates automatically using a controller (Nvidia Jetson Orin Nano), sensors (camera, ultrasonic sensor) and actuators (lighting, speakers, mist). Users can interact with the system through mobile notifications or voice commands to request specific actions or view emotional insights.
+
 
 # Brief "Market" Analysis
 Intended Customers / Users: 
@@ -10,9 +11,8 @@ Estimated Price:
 The product could sell for approximately $500-$600, depending on the desired abilities of the device such as smart home integration and mobile notifications. 
 
 # Requirements
-* Must automatically analyze emotional states through facial expressions*.
-* Must adjust the lighting according to detected emotions.
-* Must adjust the music according to detected emotions.
+* Must automatically analyze emotional states through facial expressions and body movements *.
+* Must adjust the environment (e.g., lighting, music, temperature) according to detected emotions.
 * Must be able to run continuously for long periods of time without overheating.
 * Must not compromise user privacy during facial recognition and emotion analysis.
 * Must not store personal data without explicit user consent.
