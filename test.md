@@ -1,1 +1,0 @@
-<a href="Emotion-Based-Smart-Home-System/pdfs/HC-SR04-Ultrasonic.pdf" class="image fit"><img src="images/marr_pic.jpg" alt=""></a>
