@@ -5,3 +5,4 @@
 * [10-19-2024](Meeting-Minute-10‐19‐2024)
 * [10-17-2024](Meeting-Minute-10‐17‐2024)
 * [10-12-2024](Meeting-Minute-10‐12‐2024)
+# Schematic
