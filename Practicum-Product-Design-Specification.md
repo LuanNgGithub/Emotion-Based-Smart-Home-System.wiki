@@ -11,11 +11,11 @@ Estimated Price:
 The product could sell for approximately $500-$600, depending on the desired abilities of the device such as smart home integration and mobile notifications. 
 
 # Requirements
-* Must automatically analyze emotional states through facial expressions*.
+* Must detect the users presence to start the program
+* Must automatically analyze emotional states through facial expressions.
 * Must adjust the atmosphere lamp and music according to detected emotions.
-* Should be compatible with existing smart home devices (e.g., smart speakers, lighting, thermostat).
+* Should use a water pump to squirt user with water to cool them down if needed
 * May be able to learn the user's emotional preferences over time and provide personalized suggestions.
-* May integrate with voice assistants for command-based interaction.
 * May keep a room smelling fantastic with special aromas.
 
 
