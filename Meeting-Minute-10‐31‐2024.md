@@ -14,6 +14,7 @@
 * Next Assignment.
   * Test the breadboard and change the schematic
 
-# Next Meeting 11/2/2024 at 5 PM in the Engineering Building
+# Next Meeting 
+11/2/2024 at 5 PM in the Engineering Building
 * Put together the breadboard for testing.
 * Decide on the schematic design.
