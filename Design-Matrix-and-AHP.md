@@ -1,4 +1,5 @@
 10/28/2024
+
 Group 6: Samuel Shen, Luan Nguyen, Kilo Bao, Kamal Smith
 
 Using a decision matrix and AHP, we decided on a vital sensor that we would use. This
