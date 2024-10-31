@@ -38,10 +38,10 @@ The product could sell for approximately $500-$600, depending on the desired abi
 ## Processor: 
 * Nvidia Jetson Orin Nano for real-time processing and emotion detection.
 ## Actuators:
-* Aquaneat Small Fountain Pump
+* Submersible 3V DC Water Pump
 * SW280408-1 Audio Speaker
 * LED strips
-* Aroma Diffuser
+* 5V Heated Plate
 ## Power: 
 * Household AC converted to suitable DC levels for all components.
 ## Software: 
