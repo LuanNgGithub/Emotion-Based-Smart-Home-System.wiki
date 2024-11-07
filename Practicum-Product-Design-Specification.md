@@ -11,11 +11,11 @@ Estimated Price:
 The product could sell for approximately $500-$600, depending on the desired abilities of the device such as smart home integration and mobile notifications. 
 
 # Requirements 
-* Must automatically analyze emotional states through facial expressions using the 8MP IMX219 Camera .
+* Must automatically analyze emotional states through facial expressions using the Arducam UC-844 Camera.
 * Must adjust the LED strip depending on users emotions.
-* Must adjust the music according to detected emotions.
 * Should detect the users presence using an ultrasonic sensor. 
 * Should squirt water at the user if detected emotion is angry using the Submersible 3V DC Water Pump.
+* May adjust the music according to detected emotions.
 * May be able to learn the user's emotional preferences over time and provide personalized suggestions.
 * May keep a room smelling fantastic with special aromas by using the heated plate to diffuse scented oil.
 
@@ -33,7 +33,7 @@ The product could sell for approximately $500-$600, depending on the desired abi
 
 # Design Specification
 ## Sensors: 
-* 8MP IMX219 Camera 
+* Arducam UC-844 Camera
 * HC-SR04 Ultrasonic Sensor
 ## Processor: 
 * Nvidia Jetson Orin Nano for real-time processing and emotion detection.
