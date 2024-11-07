@@ -1,5 +1,6 @@
 # Project Overview
 * [Design Specification](Practicum-Product-Design-Specification)
+* [Project Milestone](Project Milestone)
 # Schematic
 * [Preliminary Schematic](Preliminary-Schematic)
 # Design Matrix and AHP
