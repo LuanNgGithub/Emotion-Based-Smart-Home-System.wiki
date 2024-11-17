@@ -12,8 +12,8 @@ The product could sell for approximately $500-$600, depending on the desired abi
 
 # Requirements 
 * Must automatically analyze emotional states through facial expressions using the Arducam UC-844 Camera.
-* Must adjust the LED strip depending on users emotions.
-* Should detect the users presence using an ultrasonic sensor. 
+* Must adjust the LEDs depending on users emotions.
+* Must detect the users presence using an ultrasonic sensor. 
 * Should squirt water at the user if detected emotion is angry using the Submersible 3V DC Water Pump.
 * May adjust the music according to detected emotions.
 * May be able to learn the user's emotional preferences over time and provide personalized suggestions.
