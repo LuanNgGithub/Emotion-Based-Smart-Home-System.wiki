@@ -8,6 +8,7 @@
    * Need to touch up on the layout such as traces.
    * PCB almost complete. Passed all electrical tests without errors.
    * Will need to submit the layout on Wednesday.
+   * Luan tested the transistor and got it to work with the LED.
 * Design Review
    * Meet up with either team before Wednesday.
    * Discord meeting on Tuesday. Kamal will confirm with the other team.
