@@ -42,7 +42,7 @@ The product could sell for approximately $500-$600, depending on the desired abi
   * Purpose: Spray water mist depending on the emotion analysis.
 * SW280408-1 Audio Speaker
   * Purpose: Play white noise depending on the emotion analysis.
-* LED strips
+* 5050 WS2812B SMD RGB Tricolor LED
   * Purpose: Change color based on the emotion analysis.
 * 5V Heated Plate
   * Purpose: Added a few drop of favorite scented oil on the hot plate and it will helps diffuse the aroma.
