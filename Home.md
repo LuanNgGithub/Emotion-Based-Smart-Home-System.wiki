@@ -3,6 +3,7 @@
 * [Project Milestone](Project-Milestone)
 # Schematic
 * [Preliminary Schematic](Preliminary-Schematic)
+* [Final CAD](Finalized-Schematic)
 # Design Matrix and AHP
 * [Design Matrix and AHP](Design-Matrix-and-AHP)
 # Meeting Minutes
