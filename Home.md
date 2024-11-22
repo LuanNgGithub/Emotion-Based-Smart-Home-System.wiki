@@ -22,3 +22,4 @@
 * [Jetson Orin Nano Carrier Board](https://github.com/LuanNgGithub/Emotion-Based-Smart-Home-System/blob/545ce29ab0c98d323e8339141148327592344b18/PDFs/Jetson-Orin-Nano-DevKit-Carrier-Board-Specification_SP-11324-001_v1.2-1.pdf)
 # Resolved Issues
 * [GPIO Pin Stuck at 1.5V](Analysis-Process-for-GPIO-Pin-Issues)
+* [GPIO Pin Stuck at 0V](GPIO-pin-not-outputting-anything)
