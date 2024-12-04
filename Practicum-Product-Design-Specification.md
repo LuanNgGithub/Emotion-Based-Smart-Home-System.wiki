@@ -27,7 +27,7 @@ The product could sell for approximately $500-$600, depending on the desired abi
 
 
 ## Level 1 Block Diagram
-![image](https://github.com/user-attachments/assets/d55837c4-2c32-4c12-b008-3334578d1721)
+![image](https://github.com/user-attachments/assets/f9ca8d5f-4421-4e64-bd98-0d7c9113676d)
 
 
 
