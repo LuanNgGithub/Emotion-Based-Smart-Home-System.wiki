@@ -8,7 +8,7 @@ Homeowners interested in personalized home automation and wellness improvement.
 Competition: 
 Current smart home systems focus primarily on basic automations without real time analysis of the user. The Emotion-Adaptive Smart Home stands out by actively assessing and responding to emotional states, not just static environmental triggers.
 Estimated Price: 
-The product could sell for approximately $500-$600, depending on the desired abilities of the device such as smart home integration and mobile notifications. 
+The product could sell for approximately $600-$700, depending on the desired abilities of the device such as smart home integration and mobile notifications. 
 
 # Requirements 
 * Must automatically analyze emotional states through facial expressions using the Arducam UC-844 Camera.
