@@ -51,6 +51,6 @@ The product could sell for approximately $600-$700, depending on the desired abi
 * Household AC converted to suitable DC levels for all components.
 ## Software: 
 * Real-time processing implemented using Python
-* Yolov8 facial recognition software
+* Yolov11 facial recognition software
 ## Development Environment: 
 * Nvidia Jetson SDK, OpenCV for facial recognition, Python for integration logic.
